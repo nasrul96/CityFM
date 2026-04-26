@@ -1,0 +1,79 @@
+.taskFormWrapper {
+    --title-color: #81bc03;
+    --label-color: #002f87;
+
+    .title {
+        color: var(--title-color) !important;
+    }
+
+    :global(.MuiOutlinedInput-notchedOutline) {
+        border-color: var(--title-color) !important;
+    }
+
+    :global(.MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline) {
+        border-color: var(--title-color) !important;
+        border-width: 2px;
+    }
+
+    :global(.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline) {
+        border-color: var(--title-color) !important;
+        border-width: 2px;
+    }
+
+    :global(.MuiInputLabel-root) {
+        color: var(--label-color) !important;
+        font-size: 14px !important;
+    }
+
+    :global(.MuiInputLabel-root.Mui-focused) {
+        color: var(--label-color) !important;
+        font-size: 14px !important;
+    }
+
+    :global(.MuiInputBase-input) {
+        font-size: 14px !important;
+    }
+
+    :global(.MuiInputBase-input::placeholder) {
+        font-size: 14px !important;
+    }
+
+    :global(.MuiSelect-select) {
+        font-size: 14px !important;
+        background-color: white !important;
+    }
+
+    :global(.MuiOutlinedInput-root) {
+        background-color: white !important;
+    }
+
+    :global(.MuiFormHelperText-root) {
+        font-size: 14px !important;
+    }
+}
+
+.dropdownMenu {
+    background-color: white !important;
+}
+
+.dropdownMenu :global(.MuiMenuItem-root) {
+    background-color: white !important;
+    font-size: 14px !important;
+}
+
+.dropdownMenu :global(.MuiMenuItem-root:hover) {
+    background-color: white !important;
+}
+
+.dropdownMenu :global(.MuiMenu-list) {
+    background-color: white !important;
+}
+
+:global(.MuiPopover-paper) {
+    background: white !important;
+    font-size: 14px !important;
+}
+
+:global(.MuiMenuItem-root) {
+    font-size: 14px !important;
+}
